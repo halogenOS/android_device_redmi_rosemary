@@ -18,38 +18,18 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit some common LineageOS stuff.
+# Inherit some common custom stuff.
 $(call inherit-product, $(CUSTOM_VENDOR_DIR)/config/common_full_phone.mk)
 
 # Inherit device tree
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
-
-##### Kasumi Add-ons #####
-# These variables are usually controlled by CI and/or build system if
-# they aren't overridden here.
-
-KASUMI_SHIP_LAWNCHAIR := true
-KASUMI_SHIP_ADAWAY := true
-KASUMI_INCLUDE_GCGOP := true
-
-# GApps
-TARGET_GAPPS_ARCH := arm64
 
 # Bootanimation
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
-# Signing
-TARGET_NO_ENFORCE_SIGNING := true
-
-# These for example will ship Lawnchair, AdAway and GCamGO regardless
-# of what CI sets, tell build system our arch for GApps shipping is
-# ARM64, report build system about screen resolution properties for
-# picking boot animation and won't enforce signing.
-##########################
-
-PRODUCT_NAME := kasumi_rosemary
+PRODUCT_NAME := aosp_rosemary
 PRODUCT_DEVICE := rosemary
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
