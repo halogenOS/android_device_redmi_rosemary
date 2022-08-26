@@ -1,0 +1,38 @@
+[
+  {
+    "repository": "RedmiNote10S/android_kernel_redmi_rosemary",
+    "target_path": "kernel/redmi/rosemary",
+    "branch": "VoidDev-0/windowz414/android-12-stable",
+    "remote": "github"
+  },
+  {
+    "repository": "RedmiNote10S/android_vendor_redmi_rosemary",
+    "target_path": "vendor/redmi/rosemary",
+    "branch": "lineage-18.1",
+    "remote": "github"
+  },
+  {
+    "repository": "PixelExperience/vendor_mediatek-opensource",
+    "target_path": "vendor/mediatek/opensource",
+    "branch": "eleven",
+    "remote": "github"
+  },
+  {
+    "repository": "PixelExperience/vendor_mediatek_interfaces",
+    "target_path": "vendor/mediatek/interfaces",
+    "branch": "eleven",
+    "remote": "github"
+  },
+  {
+    "repository": "PixelExperience/device_mediatek_sepolicy_vndr",
+    "target_path": "device/mediatek/sepolicy_vndr",
+    "branch": "eleven",
+    "remote": "github"
+  },
+  {
+    "repository": "ProjectKasumi/vendor_gcgop",
+    "target_path": "vendor/gcgop",
+    "branch": "kasumi-v1",
+    "remote": "github"
+  }
+]
