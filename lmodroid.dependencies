@@ -1,19 +1,18 @@
 [
   {
-    "repository": "kernel_redmi_rosemary",
-    "target_path": "kernel/redmi/rosemary"
+    "repository": "RedmiNote10S/android_kernel_redmi_rosemary",
+    "target_path": "kernel/redmi/rosemary",
+    "branch": "lineage-20.0"
   },
   {
-    "repository": "vendor_redmi_rosemary",
+    "repository": "RedmiNote10S/proprietary_vendor_redmi_rosemary",
     "target_path": "vendor/redmi/rosemary",
-    "branch": "thirteen",
-    "remote": "pixel-devices-blobs"
+    "branch": "lineage-20.0"
   },
   {
-    "repository": "vendor_redmi_rosemary-firmware",
+    "repository": "RedmiNote10S/proprietary_vendor_redmi_rosemary-firmware",
     "target_path": "vendor/redmi/rosemary-firmware",
-    "branch": "thirteen",
-    "remote": "pixel-devices-blobs"
+    "branch": "lineage-20.0",
   },
   {
     "repository": "PixelExperience/vendor_mediatek-opensource",
@@ -36,13 +35,8 @@
     "branch": "thirteen"
   },
   {
-    "repository": "PixelExperience/hardware_xiaomi",
+    "repository": "LineageOS/android_hardware_xiaomi",
     "target_path": "hardware/xiaomi",
-    "branch": "thirteen"
-  },
-  {
-    "repository": "ProjectKasumi/vendor_gcgop",
-    "target_path": "vendor/gcgop",
-    "branch": "kasumi-v2"
+    "branch": "lineage-20"
   }
 ]

@@ -344,8 +344,7 @@ PRODUCT_PACKAGES += \
 
 # NGA
 PRODUCT_PACKAGES += \
-    NgaResources \
-    nga
+    NgaResources
 
 # NVRAM
 PRODUCT_PACKAGES += \
@@ -367,7 +366,7 @@ PRODUCT_PACKAGES += \
     WifiOverlayRosemary
 
 DEVICE_PACKAGE_OVERLAYS += \
-    $(DEVICE_PATH)/overlay-aosp
+    $(DEVICE_PATH)/overlay-lmo
 
 # Overridden props
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
