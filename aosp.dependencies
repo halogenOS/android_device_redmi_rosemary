@@ -1,0 +1,34 @@
+[
+  {
+    "repository": "android_kernel_redmi_rosemary",
+    "target_path": "kernel/redmi/rosemary"
+  },
+  {
+    "repository": "android_vendor_redmi_rosemary",
+    "target_path": "vendor/redmi/rosemary"
+  },
+  {
+    "repository": "android_vendor_redmi_rosemary-firmware",
+    "target_path": "vendor/redmi/rosemary-firmware"
+  },
+  {
+    "repository": "android_vendor_mediatek_opensource",
+    "target_path": "vendor/mediatek/opensource"
+  },
+  {
+    "repository": "android_vendor_mediatek_interfaces",
+    "target_path": "vendor/mediatek/interfaces"
+  },
+  {
+    "repository": "android_device_mediatek_common",
+    "target_path": "device/mediatek/common"
+  },
+  {
+    "repository": "android_device_mediatek_sepolicy_vndr",
+    "target_path": "device/mediatek/sepolicy_vndr"
+  },
+  {
+    "repository": "android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi"
+  }
+]

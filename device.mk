@@ -365,9 +365,6 @@ PRODUCT_PACKAGES += \
     TetheringOverlayRosemary \
     WifiOverlayRosemary
 
-DEVICE_PACKAGE_OVERLAYS += \
-    $(DEVICE_PATH)/overlay-lmo
-
 # Overridden props
 PRODUCT_COMPATIBLE_PROPERTY_OVERRIDE := true
 include $(DEVICE_PATH)/props/overrides.mk

@@ -1,5 +1,5 @@
 PRODUCT_MAKEFILES := \
-	$(LOCAL_DIR)/lmodroid_rosemary.mk
+	$(LOCAL_DIR)/aosp_rosemary.mk
 
 COMMON_LUNCH_CHOICES := \
-    $(foreach variant, user userdebug eng, lmodroid_rosemary-$(variant))
+    $(foreach variant, user userdebug eng, aosp_rosemary-$(variant))
