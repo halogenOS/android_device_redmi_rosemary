@@ -12,6 +12,10 @@
     "target_path": "vendor/redmi/rosemary-firmware"
   },
   {
+    "repository": "android_vendor_redmi_rosemary-miuicamera",
+    "target_path": "vendor/redmi/rosemary-miuicamera",
+  },
+  {
     "repository": "android_vendor_mediatek_opensource",
     "target_path": "vendor/mediatek/opensource"
   },
