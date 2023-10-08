@@ -1,0 +1,12 @@
+//
+// Copyright (C) 2023 Beru "Stella" Krugermeier
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "android.hardware.common-V2-ndk_platform",
+    shared_libs: ["android.hardware.common-V2-ndk"],
+    system_ext_specific: true,
+    vendor_available: true,
+}
