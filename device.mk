@@ -260,7 +260,6 @@ PRODUCT_BOOT_JARS += \
 PRODUCT_PACKAGES += \
     com.android.ims.rcsmanager \
     ImsServiceBase \
-    ImsInit \
     PresencePolling \
     RcsService \
     vendor.mediatek.hardware.videotelephony@1.0.vendor \
