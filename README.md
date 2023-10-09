@@ -33,4 +33,5 @@ The Redmi Note 10s (codenamed _"rosemary"_) is a high-end, mid-range smartphone 
 * [@myst33d](https://github.com/notmyst33d)
 * [@windowz414](https://github.com/windowz414)
 * [@SpendyYT](https://github.com/SpendyYT)
+* [@R0rt1z2](https://github.com/R0rt1z2)
 * Aylin, and many more who helped with the development for Redmi Note 10S
