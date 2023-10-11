@@ -302,10 +302,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.lights-service.mediatek
 
-# Local time
-PRODUCT_PACKAGES += \
-    local_time.default
-
 # Media
 PRODUCT_PACKAGES += \
     libmedia_codeclist \
