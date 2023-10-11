@@ -320,10 +320,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.mlipay@1.0.vendor \
     vendor.xiaomi.hardware.mlipay@1.1.vendor
 
-# MTK In-Call volumes adjusting service
-PRODUCT_PACKAGES += \
-    MtkInCallService
-
 # Mtkperf
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/vendor/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
