@@ -1,7 +1,9 @@
 [
   {
-    "repository": "android_kernel_redmi_rosemary",
-    "target_path": "kernel/redmi/rosemary"
+    "remote": "github",
+    "repository": "LineageOS/android_kernel_xiaomi_mt6785",
+    "target_path": "kernel/redmi/rosemary",
+    "branch": "lineage-20"
   },
   {
     "repository": "android_vendor_redmi_rosemary",
