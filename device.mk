@@ -92,7 +92,8 @@ PRODUCT_PACKAGES += \
     libldacBT_enc \
     libldacBT_abr \
     vendor.mediatek.hardware.audio@6.1.vendor \
-    vendor.mediatek.hardware.bluetooth.audio@2.1.vendor
+    vendor.mediatek.hardware.bluetooth.audio@2.1.vendor \
+    vendor.mediatek.hardware.bluetooth.audio@2.1-impl.vendor
 
 PRODUCT_PACKAGES += \
     MtkInCallService
