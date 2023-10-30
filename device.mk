@@ -91,7 +91,8 @@ PRODUCT_PACKAGES += \
     libbluetooth_audio_session \
     libldacBT_enc \
     libldacBT_abr \
-    vendor.mediatek.hardware.audio@6.1.vendor
+    vendor.mediatek.hardware.audio@6.1.vendor \
+    vendor.mediatek.hardware.bluetooth.audio@2.1.vendor
 
 PRODUCT_PACKAGES += \
     MtkInCallService
@@ -518,6 +519,8 @@ PRODUCT_PACKAGES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
+    android.hardware.thermal@1.0.vendor \
+    android.hardware.thermal@1.0-impl.vendor \
     android.hardware.thermal@2.0.vendor
 
 # USB
