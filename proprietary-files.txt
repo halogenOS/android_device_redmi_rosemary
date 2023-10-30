@@ -2647,3 +2647,7 @@ lib64/libvcodec_capenc.so|01b8c4b442d0928c99529f0b76e38782e866980b
 vendor/bin/hw/android.hardware.media.omx@1.0-service|0d53f4462ce63112821512b84994a6acab1e4cf6
 vendor/etc/init/android.hardware.media.omx@1.0-service.rc|1f23dc2b84896fc0d1fc875e87dc2e5250053b29
 vendor/lib/libMtkOmxVdecEx.so|c1c45ff4fbadf12b71f9ceb63e16e1362e431b2f
+
+# Protobuf - from MIUI 12.5.19.0.RKLINXM
+-vendor/lib64/libprotobuf-cpp-full-3.9.1.so
+-vendor/lib64/libprotobuf-cpp-lite-3.9.1.so
