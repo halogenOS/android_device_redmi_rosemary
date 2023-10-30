@@ -232,10 +232,8 @@ vendor/lib64/libvowp2training_alexa.vendor.so
 # Thermal
 vendor/bin/hw/android.hardware.thermal@2.0-service.mtk
 vendor/etc/init/android.hardware.thermal@2.0-service.mtk.rc
-vendor/lib/hw/android.hardware.thermal@1.0-impl.so
 vendor/lib/hw/android.hardware.thermal@2.0-impl.so
 vendor/lib/hw/thermal.mt6785.so
-vendor/lib64/hw/android.hardware.thermal@1.0-impl.so
 vendor/lib64/hw/android.hardware.thermal@2.0-impl.so
 vendor/lib64/hw/thermal.mt6785.so
 
@@ -857,7 +855,6 @@ vendor/etc/security/cacerts_supl/c542733d.0
 vendor/etc/security/cacerts_supl/f336e3d1.0
 vendor/etc/smartpa_param/AW_DSP.bin
 -vendor/etc/vintf/manifest/android.hardware.gpu@1.0-service.xml
--vendor/etc/vintf/manifest/power-default.xml
 -vendor/etc/vintf/manifest/vendor.mediatek.hardware.dplanner@2.0-service.xml
 vendor/etc/102_SummerDay.png
 vendor/etc/103_Fantasy.png
@@ -1004,7 +1001,6 @@ vendor/lib/hw/dfps.mt6785.so
 vendor/lib/hw/gps.default.so
 vendor/lib/hw/kmsetkey.beanpod.so
 vendor/lib/hw/libSoftGatekeeper.so
-vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so
 vendor/lib/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so
 vendor/lib/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
 vendor/lib/hw/vendor.mediatek.hardware.camera.postproc@1.0-impl.so
@@ -1722,7 +1718,6 @@ vendor/lib/ov64b40semco_mipi_raw_IdxMgr.so
 vendor/lib/ov64b40semco_mipi_raw_india_IdxMgr.so
 vendor/lib/ov64b40semco_mipi_raw_india_tuning.so
 vendor/lib/ov64b40semco_mipi_raw_tuning.so
-vendor/lib/vendor.mediatek.hardware.bluetooth.audio@2.1.so
 vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
 vendor/lib64/hw/dfps.mt6785.so
 vendor/lib64/hw/gps.default.so
@@ -1748,7 +1743,6 @@ vendor/lib64/APUWareUtilsServer.so
 vendor/lib64/APUWareXrpServer.so
 vendor/lib64/AVCSecureVdecCA.so
 vendor/lib64/VP9SecureVdecCA.so
-vendor/lib64/android.hidl.allocator@1.0.so
 vendor/lib64/arm.graphics-V1-ndk_platform.so
 vendor/lib64/gc02m1bsunny_mipi_mono_IdxMgr.so
 vendor/lib64/gc02m1bsunny_mipi_mono_india_IdxMgr.so
